@@ -9,7 +9,7 @@ Building backend applications with Node.js, Express.js, and NestJS.
 
 <p align="left">
   <!-- Programming Languages -->
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java,php" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java,php,dart" />
   <br/>
   <!-- Backend Development & APIs -->
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql" />
